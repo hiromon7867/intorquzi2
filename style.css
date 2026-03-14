@@ -1,0 +1,154 @@
+@charset "UTF-8";
+main {
+  width: 90%;
+  max-width: 500px; /* ただし、パソコンで見た時は最大500pxでストップさせる */
+  min-height: 300px;
+  margin: 50px auto 0;
+  border: 3px solid #000;
+  position: relative;
+}
+.quiz-container {
+  width: 100%;
+}
+.quiz-header {
+  text-align: center;
+  border-bottom: 3px solid black;
+}
+.quiz-title {
+  font-size: 24px;
+  color: white;
+  -webkit-text-stroke: 1px black;
+  border-bottom: 3px solid black;
+  margin: 0;
+  background-color: rgb(249, 105, 215);
+}
+
+#play-audio-btn {
+  font-size: 15px;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+}
+
+.quiz-question {
+  font-size: 18px;
+  padding: 25px;
+}
+
+.quiz-questions {
+  width: 100%;
+}
+
+.quiz-options {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.quiz-options li {
+  width: calc(100% / 3);
+  list-style: none;
+  box-sizing: border-box;
+}
+
+.quiz-option:not(:nth-child(3n)) {
+  border-right: 3px solid black;
+}
+
+.quiz-option:nth-child(-n + 3) {
+  border-bottom: 3px solid black;
+}
+
+.option-label {
+  text-align: center;
+  padding: 0;
+  font-size: 19px;
+  color: white;
+  font-weight: bold;
+  border-bottom: 3px solid black;
+}
+
+.bg-red {
+  background-color: #f44336;
+}
+.bg-blue {
+  background-color: #2196f3;
+}
+.bg-green {
+  background-color: #4caf50;
+}
+.bg-yellow {
+  background-color: #ffc107;
+}
+.bg-purple {
+  background-color: #9c27b0;
+}
+.bg-orange {
+  background-color: #ff9800;
+}
+
+.option-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+#result-screen,
+#score-screen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(184 180 180 / 90%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#result-text {
+  font-size: 40px;
+  margin-bottom: 10px;
+  margin-left: 20px;
+}
+
+#result-message {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+#result-icon {
+  font-size: 40px;
+}
+
+#next-btn {
+  font-size: 15px;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+#score-text {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ef1fa5;
+  margin-bottom: 30px;
+}
+
+#restart-btn {
+  font-size: 20px;
+  padding: 10px 20px;
+}
+
+#result-explanation {
+  font-size: 15px;
+  margin: 0;
+  text-align: center;
+  color: #f50a63;
+}
+.hidden {
+  display: none !important;
+}
